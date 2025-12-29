@@ -1,0 +1,12 @@
+parameters:
+  epochs: 100
+  epochs_cross: 30
+  cv_folds: 3
+  max_depth: 1
+  random_state: 1
+  verbose: 0
+  learning_rate: 0.01
+  test_size: 0.3
+
+tracking_uri:
+  experiment_name: "titanic-disaster-exp"
